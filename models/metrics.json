@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.92,
+  "precision": 0.9714285714285714,
+  "recall": 0.918918918918919,
+  "f1": 0.9444444444444444,
+  "roc_auc": 0.9896049896049897,
+  "confusion_matrix": [
+    [
+      12,
+      1
+    ],
+    [
+      3,
+      34
+    ]
+  ],
+  "class_distribution": {
+    "1": 185,
+    "0": 62
+  },
+  "rows_used": 247,
+  "features": [
+    "latitude",
+    "longitude",
+    "avg_solar_irradiance_kwh_m2_day",
+    "avg_temp_c",
+    "avg_wind_speed_m_s",
+    "annual_rainfall_mm",
+    "elevation_m",
+    "terrain_slope_percent"
+  ]
+}

@@ -1,0 +1,54 @@
+ML project :
+  step 1: Data Collection :-  1.)Via NASA power API
+                              2.)Kaggle Datasets
+  step2: Data Preprocessing
+  step3: Model Building
+  step4: Model Output 
+
+
+
+Orchestration Flow
+
+Request Intake & Validation
+FastAPI receives user inputs (text, reports, health metrics, sensor data) and validates them using Pydantic schemas.
+
+Intelligent Routing Layer
+Based on input type and use case:
+
+NLP module processes medical reports, symptoms, and user queries
+
+Classical ML models handle baseline predictions and preprocessing
+
+QML models are invoked for complex pattern analysis and feature interactions
+
+Model Abstraction Layer
+Each model type is wrapped as an independent service/interface, allowing FastAPI to:
+
+Trigger models independently or in sequence
+
+Combine outputs from multiple models
+
+Swap or upgrade models without affecting the system
+
+Asynchronous Execution
+FastAPI uses async endpoints and background tasks to execute model pipelines in parallel, ensuring low latency and scalability.
+
+Result Aggregation & Explainability
+Outputs from classical ML, QML, and NLP are aggregated into a unified, explainable response, highlighting insights, confidence levels, and trends rather than raw predictions.
+
+Security & Access Control
+All model interactions are protected with JWT-based authentication and role-based access control (RBAC) to ensure sensitive healthcare data is securely processed.
+
+
+
+📌 Core Features
+Feature                 	Why Important
+Latitude	             location based radiation
+Longitude	             location based radiation
+Average solar irradiance	power generation
+Avg annual temperature	        panel efficiency
+Wind speed	                structural safety
+Rainfall	                maintenance impact
+Terrain slope           	installation difficulty
+Elevation               	flood risk
+Nearby tall buildings   	shadow effect
